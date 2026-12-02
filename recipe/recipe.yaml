@@ -1,6 +1,6 @@
 context:
   name: mambajs
-  version: "0.23.0"
+  version: "0.25.1"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/emscripten-forge/mambajs/archive/v${{ version }}.tar.gz
-  sha256: b943cf85a3e04e1f44b986eaed562f860c57e731ed1fa03d9e544a80d84d033f
+  sha256: 6ed95bbba48bff77c53f0a5e81ca4997bfa3df517edee95dac034a7975b71fde
 
 build:
   number: 0
