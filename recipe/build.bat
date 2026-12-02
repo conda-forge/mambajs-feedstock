@@ -1,7 +1,8 @@
 @echo on
 setlocal enabledelayedexpansion
 
-call yarn install --frozen-lockfile || exit /b 1
+:: yarn 4 migrates the upstream yarn 3 lockfile, so it cannot be immutable
+call yarn install || exit /b 1
 call yarn run build || exit /b 1
 
 call npx esbuild packages/mambajs-cli/dist/index.js ^
