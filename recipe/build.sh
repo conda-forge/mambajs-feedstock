@@ -1,7 +1,8 @@
 set -euxo pipefail
 
 
-yarn install --frozen-lockfile
+# yarn 4 migrates the upstream yarn 3 lockfile, so it cannot be immutable
+yarn install
 yarn run build
 
 npx esbuild packages/mambajs-cli/dist/index.js --bundle --platform=node --outfile=mambajs.js
