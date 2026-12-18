@@ -11,7 +11,7 @@ source:
   sha256: 979395487e8ba0a23487291bff5d0a4f4e8c6683420273f073caec3f8c2c1f2d
 
 build:
-  number: 0
+  number: 1
 
 requirements:
   build:
@@ -27,6 +27,8 @@ tests:
   - script:
       - mambajs --help
       - mambajs --version
+      - if: unix
+        then: env -u CONDA_PREFIX mambajs --version
 
 about:
   homepage: https://github.com/emscripten-forge/mambajs
